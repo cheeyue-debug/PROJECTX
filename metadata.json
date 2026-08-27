@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Markets",
+  "description": "Interactive real-time global markets dashboard inspired by TradingView with live indices, futures, forex, bonds, stocks, interactive charts, and search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
